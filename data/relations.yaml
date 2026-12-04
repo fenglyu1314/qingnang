@@ -1,0 +1,15 @@
+# 角色关系网
+# 详细的人物背景写在 02-characters/ 中，这里只维护结构化的关系数据。
+#
+# 字段说明：
+#   from / to   角色 ID，格式为 char/<slug>
+#   kind        关系类型，例如 师徒、盟友、宿敌、亲属
+#   mutual      是否为双向关系
+#   note        一句话说明
+
+relations:
+  - from: char/liya
+    to: char/mentor
+    kind: 师徒
+    mutual: true
+    note: 莉娅的武艺启蒙者

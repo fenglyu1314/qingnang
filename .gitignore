@@ -1,0 +1,19 @@
+# 系统与编辑器临时文件
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
+*~
+
+# Obsidian 只忽略工作区状态， vault 内的笔记本身照常提交
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# 生成物
+site/
+dist/
+
+# 本地私有素材（如未授权参考图）
+assets/private/

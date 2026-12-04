@@ -1,0 +1,28 @@
+# 全局剧情 flag 字典
+# 场景、任务、对白中引用的 flag 必须先在此定义。
+#
+# 命名规则：小写字母 + 数字 + 下划线，例如 met_mentor、q001_done
+# 字段说明：
+#   description 含义
+#   type        boolean | counter | enum
+#   default     初始值
+#   set_by      哪些文档会设置该 flag（可选，便于追溯）
+
+flags:
+  met_mentor:
+    description: 是否已结识导师
+    type: boolean
+    default: false
+    set_by: [story/ch01/sc02]
+
+  stay_in_village:
+    description: 雨夜抉择中是否选择留在村庄
+    type: boolean
+    default: false
+    set_by: [story/ch01/sc03]
+
+  q001_done:
+    description: 任务 q001 是否已完成
+    type: boolean
+    default: false
+    set_by: [quest/q001]
